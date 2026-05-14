@@ -1,0 +1,115 @@
+﻿@import "variables";
+
+.khung-chan-trang {
+  background: $mau-nen-xam-nhat;
+  border-top: 1px solid $mau-vien-the;
+  margin-top: $khoang-lon;
+  padding: $khoang-lon $khoang-vua;
+}
+
+.noi-dung-chan-trang {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+}
+
+.khoi-ban-tin {
+  float: left;
+  width: 48%;
+  margin-right: 2%;
+}
+
+.khoi-lien-he {
+  float: left;
+  width: 48%;
+  margin-left: 2%;
+}
+
+.clearfix {
+  clear: both;
+}
+
+
+@media (max-width: $breakpoint-mobile) {
+  .khoi-ban-tin {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: $khoang-lon;
+  }
+
+  .khoi-lien-he {
+    float: none;
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+
+.khoi-ban-tin {
+  h3 {
+    margin: 0 0 $khoang-nho;
+    color: $mau-chu-den;
+    font-size: 1.15rem;
+  }
+
+  p {
+    margin: 0 0 $khoang-vua;
+    color: $mau-chu-xam;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .hang-form-ban-tin {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $khoang-nho;
+
+    input[type="email"] {
+      flex: 1 1 200px;
+      padding: 0.6rem 0.75rem;
+      border: 1px solid $mau-vien-the;
+      border-radius: $bo-goc-nho;
+      font-family: $font-chinh;
+    }
+
+    .nut-dang-ky {
+      background: $mau-chu-dao;
+      color: $mau-nen-trang;
+      border: none;
+      padding: 0.6rem 1rem;
+      border-radius: $bo-goc-nho;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: $mau-chu-dao-dam;
+      }
+    }
+  }
+}
+
+
+.khoi-lien-he {
+  h3 {
+    margin: 0 0 $khoang-nho;
+    color: $mau-chu-den;
+    font-size: 1.15rem;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: $mau-chu-xam;
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+
+  .dong-ban-quyen {
+    margin-top: $khoang-vua;
+    font-size: 0.85rem;
+    color: $mau-chu-xam-nhat;
+  }
+}
+

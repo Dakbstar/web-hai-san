@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sản phẩm — The Ocean's Gift</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="khung-dau-trang">
+      <div class="khung-logo">
+        <p class="ten-thuong-hieu">The Ocean's Gift</p>
+        <p class="slogan-nho">Tôm cua cá mực — quà tinh tế từ biển Việt Nam</p>
+      </div>
+
+      <form class="hang-tim-kiem form-tim-kiem" action="#" method="get">
+        <input
+          class="o-tim-kiem"
+          type="search"
+          name="q"
+          placeholder="Tìm theo tên món..."
+          aria-label="Tìm kiếm hải sản"
+        />
+        <button class="nut-tim-kiem" type="submit">Tìm kiếm</button>
+      </form>
+
+      <div class="hang-tien-ich">
+        <a href="#">Đăng nhập</a>
+        <a href="#">Giỏ hàng <span class="badge-gio">0</span></a>
+      </div>
+
+      <nav class="thanh-dieu-huong" aria-label="Menu chính">
+        <div class="noi-dung-nav">
+          <a class="nut-danh-muc-gia" href="san-pham.html#danh-muc-bo-loc">Danh mục sản phẩm</a>
+          <ul class="menu-chinh">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+            <li><a href="san-pham.html" class="trang-dang-xem">Sản phẩm</a></li>
+            <li><a href="lien-he.html">Liên hệ</a></li>
+            <li><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="dau-trang-san-pham" aria-labelledby="tieu-de-chinh-sp">
+      <div class="noi-dung-dau-trang-sp">
+        <h1 id="tieu-de-chinh-sp" class="tieu-de-chinh-sp">Hải sản tươi — gói theo vùng biển</h1>
+        <p class="mo-ta-dau-trang-sp">
+         Khám phá hệ thống danh mục hải sản đa dạng kết hợp cùng bộ lọc thông minh, 
+          giúp bạn dễ dàng tìm kiếm món ngon theo tên hoặc từng nhóm hàng đặc trưng. 
+          <strong>The Ocean's Gift</strong> tự hào mang đến trải nghiệm mua sắm trực tuyến 
+            hiện đại, tiện lợi và đầy đủ thông tin nhất.
+        </p>
+        <ul class="hang-usp-nho">
+          <li>Giao trong ngày (nội thành)</li>
+          <li>Ghi rõ vùng: Cam Ranh, Cà Mau, Phú Quốc…</li>
+          <li>Tư vấn chọn tươi — không cam kết thương mại thật</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="khung-catalog-san-pham">
+      <aside class="sidebar-danh-muc-sp" aria-label="Danh mục hải sản">
+        <h2>Danh mục</h2>
+        <ul class="danh-muc-noi-bo">
+          <li><a href="#nhom-tom">Tôm biển</a></li>
+          <li><a href="#nhom-cua-ghe">Cua &amp; ghẹ</a></li>
+          <li><a href="#nhom-ca">Cá biển</a></li>
+          <li><a href="#nhom-muc">Mực</a></li>
+          <li><a href="#nhom-vo-so">Ngao — sò — ốc</a></li>
+        </ul>
+      </aside>
+
+      <div class="cot-catalog-chinh">
+        <div class="hang-cong-cu-loc" id="danh-muc-bo-loc">
+          <form class="form-loc-san-pham" action="#" method="get" autocomplete="off">
+            <label for="o-loc-ten-sp">Lọc theo tên</label>
+            <input
+              id="o-loc-ten-sp"
+              class="o-loc-ten"
+              type="search"
+              placeholder="Ví dụ: tôm hùm, cua, mực…"
+              aria-label="Lọc sản phẩm theo tên"
+            />
+            <button type="submit" class="nut-loc-ap-dung">Áp dụng</button>
+          </form>
+          <div class="nhan-loc-nhanh">
+            <span class="nhan-nho">Nhóm:</span>
+            <button type="button" class="nut-loc-dm dang-chon" data-dm="">Tất cả</button>
+            <button type="button" class="nut-loc-dm" data-dm="tom">Tôm</button>
+            <button type="button" class="nut-loc-dm" data-dm="cua-ghe">Cua — ghẹ</button>
+            <button type="button" class="nut-loc-dm" data-dm="ca">Cá</button>
+            <button type="button" class="nut-loc-dm" data-dm="muc">Mực</button>
+            <button type="button" class="nut-loc-dm" data-dm="vo-so">Ngao — sò</button>
+          </div>
+        </div>
+
+        <p class="dong-dem-san-pham" id="dong-dem-ket-qua" aria-live="polite"></p>
+
+        <section class="khoi-nhom-san-pham" id="nhom-tom">
+          <h2 class="tieu-de-nhom-hang">Tôm biển</h2>
+          <div class="luoi-san-pham-rong">
+            <article class="the-hai-san the-hai-san-co-loc" id="tom-hum" data-dm="tom">
+              <span class="nhan-the-sp ban-chay">Bán chạy</span>
+              <div class="anh-the">
+                <img
+                  src="img/tom-hum-1.jpg"
+                  alt="Tôm hùm"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Tôm hùm Cam Ranh</h3>
+                <p class="mo-ta-ngan">
+                  Còn sống, size 500–800g, thịt chắc. Hấp hoặc nướng mỡ hành — phù hợp đãi khách.
+                </p>
+                <p class="dong-meta">Kiểm hàng: con nhảy mạnh, râu bạc còn đầy</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 1.250.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Tôm hùm Cam Ranh" data-gia="Từ 1.250.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="tom">
+              <span class="nhan-the-sp tuoi-song">Tươi sống</span>
+              <div class="anh-the">
+                <img
+                  src="img/tom-su.jpg"
+                  alt="Tôm sú"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Tôm sú biển Kiên Giang</h3>
+                <p class="mo-ta-ngan">Thịt giòn ngọt — rang me, chiên bơ tỏi hoặc hấp bia đều hợp cơm nhà.</p>
+                <p class="dong-meta">Tôm còn trong, vỏ bóng là tươi</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 320.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Tôm sú biển Kiên Giang" data-gia="Từ 320.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="tom">
+              <div class="anh-the">
+                <img
+                  src="img/tom-cang-xanh.jpg"
+                  alt="Tôm càng xanh"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Tôm càng xanh sống</h3>
+                <p class="mo-ta-ngan">Càng to, thịt ngọt — hấp sả hoặc nướng muối ớt, nhậu lạnh rất hợp.</p>
+                <p class="dong-meta">Chọn con còn quẫy mạnh, không đục đầu</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 450.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Tôm càng xanh sống" data-gia="Từ 450.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="khoi-nhom-san-pham" id="nhom-cua-ghe">
+          <h2 class="tieu-de-nhom-hang">Cua &amp; ghẹ</h2>
+          <div class="luoi-san-pham-rong">
+            <article class="the-hai-san the-hai-san-co-loc" id="cua" data-dm="cua-ghe">
+              <span class="nhan-the-sp ban-chay">Bán chạy</span>
+              <div class="anh-the">
+                <img
+                  src="img/cua-bien-tuoi-song.jpg"
+                  alt="Cua biển"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Cua thịt Cà Mau</h3>
+                <p class="mo-ta-ngan">Gạch vàng, càng cứng — luộc muối tiêu chanh hoặc rim me đều ngon.</p>
+                <p class="dong-meta">Bụng sập, càng không lỏng là thịt dày</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 380.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Cua thịt Cà Mau" data-gia="Từ 380.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" id="ghe" data-dm="cua-ghe">
+              <span class="nhan-the-sp tuoi-song">Tươi sống</span>
+              <div class="anh-the">
+                <img
+                  src="img/ghe-xanh.jpg"
+                  alt="Ghẹ xanh tươi sống"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Ghẹ xanh Phan Thiết</h3>
+                <p class="mo-ta-ngan">Thịt ngọt, chắc — hấp bia sả hoặc rang me; gói cẩn thận khi ship.</p>
+                <p class="dong-meta">Ghẹ còn “xì” hơi, yếm dày là tươi</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 420.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Ghẹ xanh Phan Thiết" data-gia="Từ 420.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="khoi-nhom-san-pham" id="nhom-ca">
+          <h2 class="tieu-de-nhom-hang">Cá biển</h2>
+          <div class="luoi-san-pham-rong">
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="ca">
+              <div class="anh-the">
+                <img
+                  src="img/ca-bop.jpg"
+                  alt="Cá bớp"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Cá bớp Nha Trang</h3>
+                <p class="mo-ta-ngan">Thịt trắng, ít xương dọc — kho tộ, xào lăn hoặc nướng giấy bạc.</p>
+                <p class="dong-meta">Mắt trong, mang đỏ tươi</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 195.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Cá bớp Nha Trang" data-gia="Từ 195.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="ca">
+              <div class="anh-the">
+                <img
+                  src="img/ca-thu.jpg"
+                  alt="Cá thu"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Cá thu tươi Bình Định</h3>
+                <p class="mo-ta-ngan">Thịt chắc — kho cà, nướng than hoặc làm chả cá đều hợp bữa cơm gia đình.</p>
+                <p class="dong-meta">Vảy bám chặt, bụng không lõm</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 165.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Cá thu tươi Bình Định" data-gia="Từ 165.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="khoi-nhom-san-pham" id="nhom-muc">
+          <h2 class="tieu-de-nhom-hang">Mực</h2>
+          <div class="luoi-san-pham-rong">
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="muc">
+              <div class="anh-the">
+                <img
+                  src="img/muc-tuoi.jpg"
+                  alt="Mực ống"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Mực ống Phú Quốc</h3>
+                <p class="mo-ta-ngan">Trắng dài — hấp, nướng muối ớt hoặc xào tỏi; rửa nhanh, tránh ngâm lâu.</p>
+                <p class="dong-meta">Da bóng, đầu dính chặt thân</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 220.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Mực ống Phú Quốc" data-gia="Từ 220.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="khoi-nhom-san-pham" id="nhom-vo-so">
+          <h2 class="tieu-de-nhom-hang">Ngao — sò — hàu</h2>
+          <div class="luoi-san-pham-rong">
+            <article class="the-hai-san the-hai-san-co-loc" id="so" data-dm="vo-so">
+              <div class="anh-the">
+                <img
+                  src="img/so-huyet.jpg"
+                  alt="Sò huyết"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Sò huyết Long Hải</h3>
+                <p class="mo-ta-ngan">Nấu cháo đêm lạnh rất hợp — rửa nước muối loãng cho sạch cát trước khi nấu.</p>
+                <p class="dong-meta">Mua lúc triều lên — sò mở miệng là tươi</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 85.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Sò huyết Long Hải" data-gia="Từ 85.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="vo-so">
+              <div class="anh-the">
+                <img
+                  src="img/hau-sua.jpg"
+                  alt="Hàu sữa"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Hàu sữa Phan Thiết</h3>
+                <p class="mo-ta-ngan">Nướng mỡ hành hoặc tái chanh — kiểm vỏ khít, nước trong con hàu còn trong.</p>
+                <p class="dong-meta">Không mùi lạ — hàu còn “nặng tay”</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 25.000đ/con</span>
+                  <button type="button" class="nut-mua" data-ten="Hàu sữa Phan Thiết" data-gia="Từ 25.000đ/con">Mua</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="the-hai-san the-hai-san-co-loc" data-dm="vo-so">
+              <div class="anh-the">
+                <img
+                  src="img/ngao.jpg"
+                  alt="Nghêu"
+                  loading="lazy"
+                />
+              </div>
+              <div class="noi-dung-the">
+                <h3 class="tieu-de-the">Nghêu trắng</h3>
+                <p class="mo-ta-ngan">Xào sả ớt hoặc hấp sả — ngâm nước muối vài giờ cho nhả cát trước khi chế biến.</p>
+                <p class="dong-meta">Vỏ khép kín, không bể mép</p>
+                <div class="hang-gia-mua">
+                  <span class="gia-ban">Từ 45.000đ/kg</span>
+                  <button type="button" class="nut-mua" data-ten="Nghêu trắng" data-gia="Từ 45.000đ/kg">Mua</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="khung-chan-trang">
+      <div class="noi-dung-chan-trang">
+        <div class="khoi-ban-tin">
+          <h3>Đăng ký nhận tin</h3>
+          <p>Nhận thông báo khi có đợt hải sản tươi hoặc khuyến mãi nhỏ.</p>
+          <form class="hang-form-ban-tin form-ban-tin" action="#" method="post">
+            <input type="email" name="email" placeholder="Nhập email của bạn" required />
+            <button class="nut-dang-ky" type="submit">Đăng ký</button>
+          </form>
+        </div>
+        <div class="khoi-lien-he">
+          <h3>Liên hệ</h3>
+          <ul>
+            <li>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, Hồ Chí Minh, Vietnam</li>
+            <li>Điện thoại: <a href="tel:+84376404135">0376 404 135</a></li>
+            <li>Email: <a href="mailto:dh52301295@student.stu.edu.vn">dh52301295@student.stu.edu.vn</a></li>
+            <li><a href="lien-he.html">Trang liên hệ chi tiết</a></li>
+            <li>Giờ làm việc: 8h–17h </li>
+          </ul>
+          <p class="dong-ban-quyen">Họ và tên: Nguyễn Trọng Nghĩa | MSSV: DH52301295 | Lớp: D23_TH08 | Nhóm 18 Thứ 3 Ca 4</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liên hệ — The Ocean's Gift</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="khung-dau-trang">
+      <div class="khung-logo">
+        <p class="ten-thuong-hieu">The Ocean's Gift</p>
+        <p class="slogan-nho">Tôm cua cá mực — quà tinh tế từ biển Việt Nam</p>
+      </div>
+
+      <form class="hang-tim-kiem form-tim-kiem" action="#" method="get">
+        <input
+          class="o-tim-kiem"
+          type="search"
+          name="q"
+          placeholder="Tìm món hoặc vùng biển..."
+          aria-label="Tìm kiếm hải sản"
+        />
+        <button class="nut-tim-kiem" type="submit">Tìm kiếm</button>
+      </form>
+
+      <div class="hang-tien-ich">
+        <a href="#">Đăng nhập</a>
+        <a href="#">Giỏ hàng <span class="badge-gio">0</span></a>
+      </div>
+
+      <nav class="thanh-dieu-huong" aria-label="Menu chính">
+        <div class="noi-dung-nav">
+          <a class="nut-danh-muc-gia" href="san-pham.html#danh-muc-bo-loc">Danh mục sản phẩm</a>
+          <ul class="menu-chinh">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+            <li><a href="san-pham.html">Sản phẩm</a></li>
+            <li><a href="lien-he.html" class="trang-dang-xem">Liên hệ</a></li>
+            <li><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="trang-lien-he">
+      <h1>Liên hệ</h1>
+
+      <div class="luoi-lien-he">
+        <div class="the-thong-tin-lien-he">
+          <h2>Thông tin liên lạc</h2>
+          <address>
+            <p><strong>The Ocean's Gift</strong></p>
+            <p>
+              Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, Hồ Chí Minh, Vietnam
+            </p>
+            <p>
+              Email:
+              <a href="mailto:dh52301295@stu.edu.vn">dh52301295@stu.edu.vn</a>
+            </p>
+            <p>Điện thoại: <a href="tel:+84376404135">0376 404 135</a></p>
+            <p>Giờ tư vấn: 8h–17h, thứ Hai đến thứ Sáu</p>
+          </address>
+        </div>
+
+        <div class="the-thong-tin-lien-he">
+          <h2>Gửi tin nhanh</h2>
+          <p>
+            Quán nhỏ hay nhà hàng muốn lấy sỉ theo thùng (tôm sú, cá bớp, mực ống) cứ
+            ghi rõ số lượng dự kiến và ngày cần giao — em báo giá theo giờ chợ trong tuần.
+          </p>
+          <p>
+            Cuối tuần có nhận gói “tiệc tại nhà”: khách chọn món, bên em sơ chế sạch
+            (lột vỏ tôm, cắt khúc cá) để về chỉ việc nấu — ghi trong form nếu bạn quan tâm.
+          </p>
+        </div>
+      </div>
+
+      <form class="form-lien-he-chi-tiet" action="#" method="post">
+        <h2>Biểu mẫu liên hệ</h2>
+
+        <div class="nhan-truong">
+          <label for="ho-ten-khach">Họ và tên</label>
+          <input
+            class="o-nhap-lien-he"
+            type="text"
+            id="ho-ten-khach"
+            name="ho_ten"
+            placeholder="Ví dụ: Nguyễn Văn A"
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="nhan-truong">
+          <label for="email-khach">Email</label>
+          <input
+            class="o-nhap-lien-he"
+            type="email"
+            id="email-khach"
+            name="email"
+            placeholder="email@example.com"
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="nhan-truong">
+          <label for="dien-thoai-khach">Điện thoại (tùy chọn)</label>
+          <input
+            class="o-nhap-lien-he"
+            type="tel"
+            id="dien-thoai-khach"
+            name="dien_thoai"
+            placeholder="0376 404 135"
+            autocomplete="tel"
+          />
+        </div>
+
+        <div class="nhan-truong">
+          <label for="noi-dung-lien-he">Nội dung</label>
+          <textarea
+            class="vung-van-ban"
+            id="noi-dung-lien-he"
+            name="noi_dung"
+            placeholder="Ví dụ: Đặt 5kg tôm sú giao sáng thứ Bảy tại Cao Lỗ..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="nut-gui-lien-he">Gửi tin</button>
+      </form>
+    </main>
+
+    <footer class="khung-chan-trang">
+      <div class="noi-dung-chan-trang">
+        <div class="khoi-ban-tin">
+          <h3>Đăng ký nhận tin</h3>
+          <p>Nhận thông báo khi có đợt hải sản tươi hoặc khuyến mãi nhỏ.</p>
+          <form class="hang-form-ban-tin form-ban-tin" action="#" method="post">
+            <input type="email" name="email" placeholder="Nhập email của bạn" required />
+            <button class="nut-dang-ky" type="submit">Đăng ký</button>
+          </form>
+        </div>
+        <div class="khoi-lien-he">
+          <h3>Liên hệ</h3>
+          <ul>
+            <li>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, Hồ Chí Minh, Vietnam</li>
+            <li>Điện thoại: <a href="tel:+84376404135">0376 404 135</a></li>
+            <li>Email: <a href="mailto:dh52301295@student.stu.edu.vn">dh52301295@student.stu.edu.vn</a></li>
+            <li><a href="lien-he.html">Trang liên hệ chi tiết</a></li>
+            <li>Giờ làm việc: 8h–17h </li>
+          </ul>
+          <p class="dong-ban-quyen">Họ và tên: Nguyễn Trọng Nghĩa | MSSV: DH52301295 | Lớp: D23_TH08 | Nhóm 18 Thứ 3 Ca 4</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

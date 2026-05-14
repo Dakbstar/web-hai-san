@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab03: Frame &amp; Form — The Ocean's Gift</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="khung-dau-trang">
+      <div class="khung-logo">
+        <p class="ten-thuong-hieu">The Ocean's Gift</p>
+        <p class="slogan-nho">Tôm cua cá mực — quà tinh tế từ biển Việt Nam</p>
+      </div>
+
+      <form class="hang-tim-kiem form-tim-kiem" action="#" method="get">
+        <input
+          class="o-tim-kiem"
+          type="search"
+          name="q"
+          placeholder="Tìm món hoặc vùng biển..."
+          aria-label="Tìm kiếm hải sản"
+        />
+        <button class="nut-tim-kiem" type="submit">Tìm kiếm</button>
+      </form>
+
+      <div class="hang-tien-ich">
+        <a href="#">Đăng nhập</a>
+        <a href="#">Giỏ hàng <span class="badge-gio">0</span></a>
+      </div>
+
+      <nav class="thanh-dieu-huong" aria-label="Menu chính">
+        <div class="noi-dung-nav">
+          <a class="nut-danh-muc-gia" href="san-pham.html#danh-muc-bo-loc">Danh mục sản phẩm</a>
+          <ul class="menu-chinh">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+            <li><a href="san-pham.html">Sản phẩm</a></li>
+            <li><a href="lien-he.html">Liên hệ</a></li>
+            <li><a href="lab.html" class="trang-dang-xem">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    
+    <div class="khung-trang-lab-chi-tiet">
+      <aside class="thanh-ben-lab" aria-label="Mục lục Lab03">
+        <h2 class="tieu-de-sidebar-lab">Lab03 — Mục lục</h2>
+        <ul class="danh-sach-bai-lab">
+          <li><a href="#" onclick="doiLink('http://dakb.somee.com/Lab03/Vi_du_Lab01/index.html'); return false;">Lab3_1</a></li>
+          <li><a href="#" onclick="doiLink('http://dakb.somee.com/Lab03/Vi_du/index.html'); return false;">Lab3_2</a></li>
+        </ul>
+        <a class="nut-tro-ve-danh-sach-lab" href="lab.html">← Quay lại danh sách Lab</a>
+      </aside>
+
+      <div class="noi-dung-iframe-lab">
+        <p class="ghi-chu-iframe">Bài lab trên Somee — <code>dakb.somee.com</code>.</p>
+        <iframe
+          id="khung-bai-lab-mau"
+          class="khung-bai-lab-mau"
+          title="Nội dung bài lab (Somee)"
+        ></iframe>
+      </div>
+    </div>
+
+    <footer class="khung-chan-trang">
+      <div class="noi-dung-chan-trang">
+        <div class="khoi-ban-tin">
+          <h3>Đăng ký nhận tin</h3>
+          <p>Nhận thông báo khi có đợt hải sản tươi hoặc khuyến mãi nhỏ.</p>
+          <form class="hang-form-ban-tin form-ban-tin" action="#" method="post">
+            <input type="email" name="email" placeholder="Nhập email của bạn" required />
+            <button class="nut-dang-ky" type="submit">Đăng ký</button>
+          </form>
+        </div>
+        <div class="khoi-lien-he">
+          <h3>Liên hệ</h3>
+          <ul>
+            <li>Địa chỉ: 180 Cao Lỗ, Phường 4, Quận 8, Hồ Chí Minh, Vietnam</li>
+            <li>Điện thoại: <a href="tel:+84376404135">0376 404 135</a></li>
+            <li>Email: <a href="mailto:dh52301295@student.stu.edu.vn">dh52301295@student.stu.edu.vn</a></li>
+            <li><a href="lien-he.html">Trang liên hệ chi tiết</a></li>
+            <li>Giờ làm việc: 8h–17h </li>
+          </ul>
+          <p class="dong-ban-quyen">Họ và tên: Nguyễn Trọng Nghĩa | MSSV: DH52301295 | Lớp: D23_TH08 | Nhóm 18 Thứ 3 Ca 4</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function doiLink(link) {
+        document.getElementById('khung-bai-lab-mau').src = link;
+      }
+      doiLink('http://dakb.somee.com/Lab03/Vi_du_Lab01/index.html');
+    </script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,169 @@
+﻿@import "variables";
+
+
+.khung-dau-trang {
+  background: $mau-nen-trang;
+  border-bottom: 1px solid $mau-vien-the;
+}
+
+
+.khung-logo {
+  background: $mau-nen-logo;
+  color: $mau-nen-trang;
+  text-align: center;
+  padding: $khoang-lon $khoang-vua;
+
+  
+  .ten-thuong-hieu {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  .slogan-nho {
+    margin: $khoang-nho 0 0;
+    font-size: 0.9rem;
+    opacity: 0.85;
+  }
+}
+
+
+.hang-tim-kiem {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-vua;
+  overflow: hidden;
+
+  .o-tim-kiem {
+    float: left;
+    width: 72%;
+    min-width: 200px;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid $mau-vien-the;
+    border-radius: $bo-goc-nho;
+    font-family: $font-chinh;
+    font-size: 1rem;
+  }
+
+  
+  .nut-tim-kiem {
+    float: right;
+    margin-left: $khoang-nho;
+    background: $mau-chu-dao;
+    color: $mau-nen-trang;
+    border: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: $bo-goc-nho;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+
+    &:hover {
+      background: $mau-chu-dao-dam;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+
+.hang-tien-ich {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: 0 $khoang-vua $khoang-vua;
+  text-align: right;
+  font-size: 0.95rem;
+
+  a {
+    color: $mau-chu-den;
+    text-decoration: none;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: $khoang-lon;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $mau-chu-dao;
+    }
+  }
+
+  
+  .badge-gio {
+    background: $mau-chu-dao;
+    color: $mau-nen-trang;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    padding: 0.1rem 0.45rem;
+    font-weight: 700;
+  }
+}
+
+
+.thanh-dieu-huong {
+  background: $mau-chu-dao;
+  color: $mau-nen-trang;
+
+  .noi-dung-nav {
+    max-width: $rong-toi-da;
+    margin: 0 auto;
+    padding: 0.65rem $khoang-vua;
+    overflow: hidden;
+  }
+
+  
+  .nut-danh-muc-gia {
+    background: $mau-nut-danh-muc;
+    color: $mau-nen-trang;
+    border: none;
+    padding: 0.5rem 0.9rem;
+    border-radius: $bo-goc-nho;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    transition: filter 0.2s ease, transform 0.15s ease;
+    text-decoration: none;
+    font-size: inherit;
+    font-family: inherit;
+
+    &:hover {
+      filter: brightness(1.08);
+    }
+  }
+
+  
+  .menu-chinh {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+
+    li {
+      display: inline-block;
+      margin-right: 1rem;
+    }
+
+    li:last-child {
+      margin-right: 0;
+    }
+
+    a {
+      color: $mau-nen-trang;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.35rem 0;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s ease, opacity 0.2s ease;
+
+      &:hover,
+      &.trang-dang-xem {
+        border-bottom-color: rgba(255, 255, 255, 0.9);
+      }
+    }
+  }
+}
+

@@ -1,0 +1,758 @@
+﻿@import "variables";
+@import "header";
+@import "footer";
+@import "sanpham";
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: $font-chinh;
+  color: $mau-chu-den;
+  background: $mau-nen-trang;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.banner-lon {
+  position: relative;
+  min-height: 320px;
+  display: block;
+  text-align: center;
+  padding: $khoang-lon $khoang-vua;
+  color: $mau-nen-trang;
+  background:
+    linear-gradient(120deg, rgba(13, 92, 99, 0.85), rgba(31, 164, 99, 0.75)),
+    url("../img/ca-bop.jpg")
+      center / cover no-repeat;
+
+  @media (max-width: $breakpoint-mobile) {
+    min-height: 260px;
+  }
+
+  .noi-dung-banner {
+    max-width: 640px;
+  }
+
+  h1 {
+    margin: 0 0 $khoang-nho;
+    font-size: 2rem;
+    font-weight: 900;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.05rem;
+    opacity: 0.95;
+    line-height: 1.6;
+  }
+
+  .nut-xem-san-pham {
+    display: inline-block;
+    margin-top: $khoang-vua;
+    background: $mau-nen-trang;
+    color: $mau-chu-dao-dam;
+    font-weight: 800;
+    padding: 0.65rem 1.25rem;
+    border-radius: $bo-goc-vua;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  .hang-cta-banner {
+    text-align: center;
+    margin-top: $khoang-vua;
+
+    .nut-phu-trang {
+      display: inline-block;
+      margin: 0 $khoang-nho $khoang-nho 0;
+      padding: 0.55rem 1.1rem;
+      border-radius: $bo-goc-nho;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      color: $mau-nen-trang;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
+    }
+  }
+}
+
+
+.khoi-gioi-thieu-ngan {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua 0;
+
+  h2 {
+    margin: 0 0 $khoang-nho;
+    font-size: 1.25rem;
+  }
+
+  p {
+    margin: 0;
+    color: $mau-chu-xam;
+    max-width: 720px;
+
+    a {
+      color: $mau-chu-dao-dam;
+      font-weight: 600;
+    }
+  }
+}
+
+
+.trang-noi-dung {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua;
+
+  h1 {
+    margin-top: 0;
+    font-size: 1.75rem;
+  }
+
+  h2 {
+    margin-top: $khoang-lon;
+    font-size: 1.2rem;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+    color: $mau-chu-xam;
+  }
+
+  p {
+    color: $mau-chu-xam;
+    line-height: 1.7;
+  }
+
+  a {
+    color: $mau-chu-dao-dam;
+  }
+}
+
+
+.bang-lab {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: $khoang-vua;
+  font-size: 0.95rem;
+
+  th,
+  td {
+    border: 1px solid $mau-vien-the;
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: $mau-nen-xam-nhat;
+    color: $mau-chu-den;
+  }
+
+  tbody tr:nth-child(even) {
+    background: rgba($mau-nen-xam-nhat, 0.5);
+  }
+}
+
+
+.dau-trang-thu-nho {
+  .khung-logo {
+    padding: $khoang-vua $khoang-vua;
+  }
+
+  .ten-thuong-hieu {
+    font-size: 1.35rem;
+  }
+}
+
+
+.trang-lien-he {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua;
+
+  > h1 {
+    margin: 0 0 $khoang-nho;
+    font-size: 1.75rem;
+  }
+
+  > .doan-dan-nhap {
+    margin: 0 0 $khoang-lon;
+    color: $mau-chu-xam;
+    line-height: 1.7;
+    max-width: 720px;
+  }
+}
+
+.luoi-lien-he {
+  overflow: hidden;
+}
+
+.luoi-lien-he > * {
+  float: left;
+  width: 50%;
+  box-sizing: border-box;
+  padding: 0 $khoang-vua;
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .luoi-lien-he > * {
+    float: none;
+    width: 100%;
+    padding: 0;
+  }
+}
+
+
+.the-thong-tin-lien-he {
+  background: $mau-nen-trang;
+  border: 1px solid $mau-vien-the;
+  border-radius: $bo-goc-vua;
+  padding: $khoang-vua;
+  box-shadow: $bong-the-nhe;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+
+  &:hover {
+    box-shadow: $bong-the-hover;
+    transform: translateY(-3px);
+  }
+
+  h2 {
+    margin: 0 0 $khoang-nho;
+    font-size: 1.1rem;
+    color: $mau-chu-den;
+  }
+
+  p,
+  address {
+    margin: 0;
+    color: $mau-chu-xam;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    font-style: normal;
+  }
+
+  a {
+    color: $mau-chu-dao-dam;
+    font-weight: 600;
+  }
+}
+
+
+.form-lien-he-chi-tiet {
+  background: $mau-nen-trang;
+  border: 1px solid $mau-vien-the;
+  border-radius: $bo-goc-vua;
+  padding: $khoang-vua;
+  box-shadow: $bong-the-nhe;
+
+  h2 {
+    margin: 0 0 $khoang-vua;
+    font-size: 1.15rem;
+  }
+
+  .nhan-truong {
+    display: block;
+    margin-bottom: $khoang-vua;
+  }
+
+  label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: $mau-chu-den;
+  }
+
+  .o-nhap-lien-he,
+  .vung-van-ban {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid $mau-vien-the;
+    border-radius: $bo-goc-nho;
+    font-family: $font-chinh;
+    font-size: 1rem;
+  }
+
+  .vung-van-ban {
+    min-height: 120px;
+    resize: vertical;
+  }
+
+  .nut-gui-lien-he {
+    margin: 0;
+    background: $mau-chu-dao;
+    color: $mau-nen-trang;
+    border: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: $bo-goc-nho;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+
+    &:hover {
+      background: $mau-chu-dao-dam;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+
+.doan-phu-giai-thich {
+  color: $mau-chu-xam;
+  margin: 0 0 $khoang-vua;
+  max-width: 720px;
+  line-height: 1.65;
+}
+
+
+.khu-vuc-tin-tuc {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua;
+  background: $mau-nen-xam-nhat;
+  border-top: 1px solid $mau-vien-the;
+  border-bottom: 1px solid $mau-vien-the;
+
+  .tieu-de-tin-tuc {
+    margin: 0 0 $khoang-nho;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: $mau-chu-den;
+  }
+
+  .mo-ta-muc-tin {
+    margin: 0 0 $khoang-vua;
+    color: $mau-chu-xam;
+    max-width: 720px;
+    line-height: 1.65;
+
+    a {
+      color: $mau-chu-dao-dam;
+      font-weight: 600;
+    }
+  }
+
+  .luoi-tin-tuc {
+    overflow: hidden;
+  }
+
+  .luoi-tin-tuc .the-tin-tuc {
+    float: left;
+    width: 32%;
+    margin: 0 $khoang-vua $khoang-vua 0;
+    box-sizing: border-box;
+  }
+
+  .luoi-tin-tuc .the-tin-tuc:nth-child(3n) {
+    margin-right: 0;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    .luoi-tin-tuc .the-tin-tuc {
+      float: none;
+      width: 100%;
+      margin-right: 0;
+    }
+  }
+
+  .the-tin-tuc {
+    background: $mau-nen-trang;
+    border: 1px solid $mau-vien-the;
+    border-radius: $bo-goc-vua;
+    overflow: hidden;
+    box-shadow: $bong-the-nhe;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+
+    &:hover {
+      box-shadow: $bong-the-hover;
+      transform: translateY(-3px);
+    }
+  }
+
+  .anh-tin {
+    height: 180px;
+    overflow: hidden;
+    background: $mau-nen-xam-nhat;
+
+    img {
+      height: 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .noi-dung-tin {
+    padding: $khoang-vua;
+  }
+
+  .tieu-de-bai-tin {
+    margin: 0 0 $khoang-nho;
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.35;
+    color: $mau-chu-den;
+  }
+
+  .tom-tat-tin {
+    margin: 0;
+    font-size: 0.9rem;
+    color: $mau-chu-xam;
+    line-height: 1.55;
+  }
+
+  .ngay-dang-tin {
+    display: block;
+    margin-top: $khoang-nho;
+    font-size: 0.8rem;
+    color: $mau-chu-xam-nhat;
+  }
+}
+
+
+.khung-trang-lab-chi-tiet {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua;
+  overflow: hidden;
+}
+
+.khung-trang-lab-chi-tiet .thanh-ben-lab {
+  float: left;
+  width: 240px;
+  margin-right: $khoang-lon;
+}
+
+.khung-trang-lab-chi-tiet .noi-dung-iframe-lab,
+.khung-trang-lab-chi-tiet .noi-dung-lab-chinh {
+  float: left;
+  width: 72%;
+  min-width: 0;
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .khung-trang-lab-chi-tiet .thanh-ben-lab,
+  .khung-trang-lab-chi-tiet .noi-dung-iframe-lab,
+  .khung-trang-lab-chi-tiet .noi-dung-lab-chinh {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+
+.thanh-ben-lab {
+  position: sticky;
+  top: 1rem;
+  background: $mau-nen-trang;
+  border: 1px solid $mau-vien-the;
+  border-radius: $bo-goc-vua;
+  padding: $khoang-vua;
+  box-shadow: $bong-the-nhe;
+
+  @media (max-width: $breakpoint-mobile) {
+    position: static;
+  }
+
+  .tieu-de-sidebar-lab {
+    margin: 0 0 $khoang-nho;
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: $mau-chu-den;
+  }
+
+  .danh-sach-bai-lab {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    a {
+      display: block;
+      padding: 0.5rem 0.65rem;
+      color: $mau-chu-den;
+      text-decoration: none;
+      border-radius: $bo-goc-nho;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: background 0.2s ease, color 0.2s ease;
+
+      &:hover {
+        background: $mau-nen-xam-nhat;
+        color: $mau-chu-dao;
+      }
+    }
+
+    .muc-tieu-de-khong-link {
+      display: block;
+      padding: 0.5rem 0.65rem;
+      color: $mau-chu-xam;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+  }
+
+  .nut-tro-ve-danh-sach-lab {
+    display: inline-block;
+    margin-top: $khoang-vua;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: $mau-chu-dao-dam;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+
+.noi-dung-iframe-lab {
+  min-width: 0;
+
+  .khung-bai-lab-mau {
+    width: 100%;
+    min-height: 85vh;
+    border: 1px solid $mau-vien-the;
+    border-radius: $bo-goc-vua;
+    display: block;
+    background: $mau-nen-xam-nhat;
+  }
+
+  .ghi-chu-iframe {
+    margin: 0 0 $khoang-nho;
+    font-size: 0.88rem;
+    color: $mau-chu-xam;
+  }
+}
+
+
+.noi-dung-lab-chinh {
+  min-width: 0;
+
+  .tieu-de-lab-lon {
+    margin: 0 0 $khoang-lon;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: $mau-chu-den;
+  }
+
+  .muc-bai-lab {
+    scroll-margin-top: 1.25rem;
+    margin-bottom: $khoang-lon;
+    padding: $khoang-vua;
+    background: $mau-nen-trang;
+    border: 1px solid $mau-vien-the;
+    border-radius: $bo-goc-vua;
+    box-shadow: $bong-the-nhe;
+
+    &:target {
+      box-shadow: 0 0 0 2px $mau-chu-dao, $bong-the-nhe;
+    }
+
+    h2 {
+      margin: 0 0 $khoang-nho;
+      font-size: 1.2rem;
+      color: $mau-chu-den;
+    }
+
+    p,
+    ul,
+    pre,
+    ol {
+      color: $mau-chu-xam;
+      line-height: 1.65;
+      font-size: 0.95rem;
+    }
+
+    pre {
+      background: $mau-nen-xam-nhat;
+      padding: $khoang-vua;
+      border-radius: $bo-goc-nho;
+      overflow-x: auto;
+      font-size: 0.85rem;
+    }
+  }
+
+  .doan-nhan-lab6 {
+    margin: 0;
+    color: $mau-chu-xam;
+    line-height: 1.65;
+    font-size: 0.95rem;
+  }
+}
+
+
+.bang-lab .lien-lab-chi-tiet {
+  font-weight: 600;
+  color: $mau-chu-dao-dam;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+
+.trang-danh-sach-lab {
+  max-width: $rong-toi-da;
+  margin: 0 auto;
+  padding: $khoang-lon $khoang-vua;
+
+  .tieu-de-trang-lab {
+    margin: 0 0 $khoang-nho;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: $mau-chu-den;
+  }
+
+  .gioi-thieu-trang-lab {
+    margin: 0 0 $khoang-lon;
+    color: $mau-chu-xam;
+    line-height: 1.65;
+    max-width: 720px;
+  }
+}
+
+
+.luoi-the-lab-tong-hop {
+  overflow: hidden;
+}
+
+.luoi-the-lab-tong-hop .the-lab-tong-hop {
+  float: left;
+  width: 48%;
+  margin: 0 $khoang-vua $khoang-vua 0;
+  box-sizing: border-box;
+}
+
+.luoi-the-lab-tong-hop .the-lab-tong-hop:nth-child(2n) {
+  margin-right: 0;
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .luoi-the-lab-tong-hop .the-lab-tong-hop {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+
+.the-lab-tong-hop {
+  background: $mau-nen-trang;
+  border: 1px solid $mau-vien-the;
+  border-radius: $bo-goc-vua;
+  padding: $khoang-vua;
+  box-shadow: $bong-the-nhe;
+  display: block;
+  min-height: 100%;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+
+  &:hover {
+    box-shadow: $bong-the-hover;
+    transform: translateY(-2px);
+  }
+}
+
+
+.tieu-de-nhom-lab {
+  margin: 0 0 $khoang-vua;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: $mau-chu-den;
+  line-height: 1.35;
+}
+
+
+.danh-sach-phien-ban-lab {
+  list-style: none;
+  margin: 0 0 $khoang-vua;
+  padding: 0;
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+
+  li.chi-co-ten-lab {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: $mau-chu-xam;
+  }
+
+  a {
+    color: $mau-chu-den;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $mau-chu-dao;
+      text-decoration: underline;
+    }
+  }
+}
+
+
+.nut-xem-chi-tiet-lab {
+  display: block;
+  text-align: center;
+  background: $mau-chu-dao;
+  color: $mau-nen-trang;
+  padding: 0.55rem 1rem;
+  border-radius: $bo-goc-nho;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: auto;
+  transition: background 0.2s ease, transform 0.15s ease;
+
+  &:hover {
+    background: $mau-chu-dao-dam;
+    color: $mau-nen-trang;
+  }
+
+  &:active {
+    transform: scale(0.99);
+  }
+}
+
